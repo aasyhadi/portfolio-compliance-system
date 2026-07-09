@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.env
+
+# Pytest
+.pytest_cache/
+
+# Alembic cache
+*.log
+
+# Reports and uploads
+reports/*.xlsx
+uploads/holdings/*
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Database
+*.db
